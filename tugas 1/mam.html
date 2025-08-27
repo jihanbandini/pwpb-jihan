@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<title>Makanan Sunda</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: white;
+        margin: 0;
+        padding: 0;
+        text-align: center;
+    }
+    h1 {
+        font-family: "Comic Sans MS", cursive;
+        text-decoration: underline;
+        color: black;
+        margin: 20px 0;
+    }
+
+    p.kiri {
+        text-align: left;
+    }
+    p.kanan {
+        text-align: right;
+    }
+    p.cent {
+        text-align: center;
+    }
+    p.just {
+        text-align: justify;
+    }
+    .container {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        max-width: 800px;
+        margin: auto;
+    }
+    .box {
+        padding: 20px;
+        color: white;
+    }
+    .box1 {
+        grid-column: span 2;
+        background-color: #3f2cc4; 
+    }
+    .box2 {
+        background-color: #337ab7; 
+    }
+    .box3 {
+        background-color: #9dd2f7; 
+        color: rgb(255, 255, 255);
+    }
+    .box4 {
+        grid-column: span 2;
+        background-color: #cc00a5; 
+    }
+</style>
+</head>
+<body>
+
+<h1>Makanan Sunda</h1>
+
+<div class="container">
+    <div class="box box1">
+        <p class="cent"><strong>Soto Bandung</strong> adalah soto berkuah bening dengan potongan daging sapi, lobak, dan taburan kacang kedelai. </p>
+    </div>
+    <div class="box box2">
+        <p class="kiri"><strong>Nasi Liwet</strong> adalah nasi gurih khas Sunda yang dimasak dengan santan, daun salam, serai, dan bawang merah, biasanya disajikan bersama ikan asin, lalapan, dan sambal terasi pedas.</p>
+    </div>
+    <div class="box box3">
+        <p class="kanan"><strong>Karedok</strong> adalah salad khas Sunda dengan sayuran mentah seperti kacang panjang, kol, tauge, dan mentimun yang disiram bumbu kacang segar gurih, manis, dan sedikit pedas.</p>
+    </div>
+    <div class="box box4">
+        <p class="just"><strong>Seblak</strong> adalah makanan berisi kerupuk basah yang direbus dan dicampur dengan berbagai bahan seperti sayuran, telur, atau seafood dan macam macam baso.</p>
+
+</div>
+
+</body>
+</html>
